@@ -22,9 +22,7 @@ Proteger los datos de cuentas, credenciales y registros asociados a las mascotas
 
 ## Documentación
 
-- [Documento colaborativo del Plan de Seguridad](URL)
-- [PDF revisado por el equipo](URL)
-- [Curso Introducción a Ciberseguridad y evidencias](URL)
+- [Plan de seguridad del Proyecto Integrador](https://drive.google.com/file/d/1ZJjG7XaDVn0OreO8f5tTthOGi7NgKyjL/view?usp=sharing)
 
 ## Hallazgos y políticas planificadas
 
