@@ -1,5 +1,3 @@
-# Sprint 0
-
 ## Resumen
 
 Durante el Sprint 0 el equipo únicamente elaboró el documento **Evidencia Evaluativa III Grupo Dev Team**. No se inició el desarrollo ni se realizaron reuniones formales del equipo, debido a que se estaba esperando la confirmación e incorporación de nuevos integrantes.
