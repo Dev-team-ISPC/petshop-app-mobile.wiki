@@ -8,8 +8,8 @@ En el Sprint 1 se retomó el proyecto después de la incorporación de los nuevo
 |---|---|
 | Objetivo | Reorganizar el proyecto, actualizar el Product Backlog y preparar la documentación y las Activities correspondientes al Sprint 1 |
 | Fecha de inicio | 13/09/2026 |
-| Fecha de cierre | COMPLETAR |
-| Milestone | [Sprint 1](AGREGAR_ENLACE) |
+| Fecha de cierre | 15/09/2026 |
+| Milestone | [Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2) |
 | Scrum Master | Francisco Junco |
 | Integrantes | Claudio Nicolas Audicio, Francisco Junco, Lautaro Ancillotti, Maximiliano Fernandez, Carlos Ferri del Castillo y Cesar Ramiro Ruggieri |
 
@@ -43,8 +43,6 @@ Organizar el Product Backlog, crear las Issues y el Milestone del Sprint, actual
 | Revisar Activities y navegación | ASIGNAR | Pendiente | AGREGAR |
 | Preparar Plan de Pruebas y Test Cases | ASIGNAR | Pendiente | AGREGAR |
 | Actualizar IEEE 830 | ASIGNAR | Pendiente | AGREGAR |
-
-Si utilizaron Poker Planning, agregar aquí el enlace y las estimaciones. Si no lo utilizaron, indicar que las tareas se estimaron mediante acuerdo del equipo.
 
 ## Daily
 
@@ -93,10 +91,6 @@ Cuando se realice, completar:
 - Enlace al video de navegación de hasta cinco minutos.
 - Enlace al Anexo II del IEEE 830 con las capturas.
 
-### Resultado del Sprint
-
-COMPLETAR AL CIERRE. No marcar como terminado aquello que continúe pendiente o no haya sido validado.
-
 ## Retrospective
 
 **Estado:** pendiente de realizar al cierre del Sprint 1.
@@ -106,10 +100,6 @@ Puede utilizarse IdeaBoardz y agregar aquí el enlace. Estructura sugerida:
 | Qué funcionó bien | Qué debemos mejorar | Acción para Sprint 2 | Responsable |
 |---|---|---|---|
 | COMPLETAR | COMPLETAR | COMPLETAR | COMPLETAR |
-
-### Enlace al tablero de retrospectiva
-
-- [IdeaBoardz Sprint 1](AGREGAR_ENLACE)
 
 ## Documentación y evidencias
 
