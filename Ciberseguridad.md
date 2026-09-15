@@ -4,7 +4,7 @@ El equipo realizó un análisis inicial de seguridad del proyecto Petshop App Mo
 considerando los principios de Confidencialidad, Integridad y Disponibilidad (CIA)
 y vulnerabilidades asociadas a OWASP Top 10.
 
-### Documentación
+## Documentación
 
 - Documentación_Ciberseguridad_AppPetShop
   [Google Docs]
