@@ -1,4 +1,4 @@
-## Plan de Seguridad
+## Plan de Seguridad (Estado: Diseñado / Planificado)
 
 El equipo realizó un análisis inicial de seguridad del proyecto Petshop App Mobile,
 considerando los principios de Confidencialidad, Integridad y Disponibilidad (CIA)
