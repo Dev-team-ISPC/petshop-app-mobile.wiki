@@ -1,5 +1,3 @@
-# Testing
-
 ## Plan de Pruebas
 [Documento]
 
