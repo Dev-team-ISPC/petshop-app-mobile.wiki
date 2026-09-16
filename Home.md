@@ -95,5 +95,5 @@ El proyecto se encuentra en desarrollo incremental. Los avances, tareas pendient
 | Repositorio principal | [Petshop App Mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile) |
 | Kanban | [Abrir tablero](https://github.com/orgs/Dev-team-ISPC/projects/1) |
 | IEEE 830 | [Abrir documento](EN PROCESO) |
-| Testing | [[[Testing]](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Testing)] |
-| Ciberseguridad | [[[Ciberseguridad]](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Ciberseguridad)] |
+| Testing | [[Testing]] |
+| Ciberseguridad | [[Ciberseguridad]] |
