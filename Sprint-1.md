@@ -95,20 +95,18 @@ Cuando se realice, completar:
 
 **Estado:** pendiente de realizar al cierre del Sprint 1.
 
-Puede utilizarse IdeaBoardz y agregar aquí el enlace. Estructura sugerida:
-
 | Qué funcionó bien | Qué debemos mejorar | Acción para Sprint 2 | Responsable |
 |---|---|---|---|
 | COMPLETAR | COMPLETAR | COMPLETAR | COMPLETAR |
 
 ## Documentación y evidencias
 
-- [IEEE 830](AGREGAR_ENLACE_CON_PERMISO_DE_COMENTARIO)
-- [Documento de Ciberseguridad](AGREGAR_ENLACE)
-- [Testing](AGREGAR_ENLACE_A_LA_PAGINA_WIKI)
-- [Kanban](AGREGAR_ENLACE)
-- [Milestone Sprint 1](AGREGAR_ENLACE)
-- [Video de navegación](AGREGAR_ENLACE)
+- [IEEE 830](EN PROCESO)
+- [Documento de Ciberseguridad](https://docs.google.com/document/d/1ya8T_t_RSZDmOsG1vNWVWRDl039tSZMJ/edit?usp=sharing&ouid=113671147371655243826&rtpof=true&sd=true)
+- [Testing](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Testing)
+- [Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
+- [Milestone Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)
+- [Video de navegación](X)
 
 ## Checklist de cierre
 
