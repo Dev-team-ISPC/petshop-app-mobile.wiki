@@ -42,8 +42,8 @@ El incremento de Sprint 1 prioriza la navegación entre pantallas, la pantalla d
 - [Repositorio principal](https://github.com/Dev-team-ISPC/petshop-app-mobile)
 - [Repositorio Programador Web](https://github.com/Dev-team-ISPC/petshop-app)
 - [Repositorio de actividades móviles](https://github.com/Dev-team-ISPC/AplicacionMovil)
-- Documentación Ciberseguridad App Petshop Mobile.
-- Proyecto ABP 2026 del ISPC.
+- Documentación Ciberseguridad App Petshop Mobile (https://docs.google.com/document/d/1ya8T_t_RSZDmOsG1vNWVWRDl039tSZMJ/edit?usp=sharing&ouid=113671147371655243826&rtpof=true&sd=true)
+- Proyecto ABP 2026 del ISPC Primer Cuatrimestre (https://github.com/Dev-team-ISPC/petshop-app)
 
 ### 1.5 Equipo
 
@@ -255,7 +255,7 @@ Añadir el enlace al video de navegación de hasta cinco minutos y la fecha de g
 
 ## Anexo III Documentación complementaria
 
-- Enlace al Plan de Pruebas y planilla de Test Cases.
-- Enlace al Plan de Seguridad y diseño de autenticación.
-- Enlace a la Wiki del proyecto.
-- Enlace al Kanban y Milestones.
+- Enlace al Plan de Pruebas y planilla de Test Cases. (En proceso)
+- Enlace al Plan de Seguridad y diseño de autenticación. (En proceso)
+- Enlace a la Wiki del proyecto. (En proceso)
+- Enlace al Kanban y Milestones. (En proceso)
