@@ -34,11 +34,10 @@ También se utilizan GitHub Issues, Milestones y un tablero Kanban para registra
 
 - [[Sprint 0]]
 - [[Sprint 1]]
-- [[Sprint 2]]
 
 ## Documentación
 
-- [Documento IEEE 830](AGREGAR_ENLACE_AL_DOCUMENTO)
+- [Documento IEEE 830](EN PROCESO)
 - [[Testing]]
 - [[Ciberseguridad]]
 - [Tablero Kanban](AGREGAR_ENLACE_AL_KANBAN)
@@ -94,7 +93,7 @@ El proyecto se encuentra en desarrollo incremental. Los avances, tareas pendient
 | Recurso | Enlace |
 |---|---|
 | Repositorio principal | [Petshop App Mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile) |
-| Kanban | [Abrir tablero](AGREGAR_ENLACE_AL_KANBAN) |
-| IEEE 830 | [Abrir documento](AGREGAR_ENLACE_AL_DOCUMENTO) |
-| Testing | [[Testing]] |
-| Ciberseguridad | [[Ciberseguridad]] |
+| Kanban | [Abrir tablero](https://github.com/orgs/Dev-team-ISPC/projects/1) |
+| IEEE 830 | [Abrir documento](EN PROCESO) |
+| Testing | [[[Testing]](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Testing)] |
+| Ciberseguridad | [[[Ciberseguridad]](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Ciberseguridad)] |
