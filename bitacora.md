@@ -15,23 +15,19 @@ La bitácora contiene:
 * Documentos colaborativos utilizados.
 * Acuerdos sobre Issues, commits y organización del repositorio.
 
-## Documento de la Bitácora
+Documento de la Bitácora
+[Abrir Bitácora de trabajo del Sprint 1](https://docs.google.com/document/d/1riKSZn3TF7HOO6M_r1yird3V92ILlcVcgVzHWb9YrAw/edit?usp=sharing)
 
-[* [[Abrir Bitácora de trabajo del Sprint 1] (https://docs.google.com/document/d/1riKSZn3TF7HOO6M_r1yird3V92ILlcVcgVzHWb9YrAw/edit?usp=sharing)]
+El documento debe contar con permisos de visualización o comentario para permitir su revisión.
 
-> El documento debe contar con permisos de visualización o comentario para permitir su revisión.
+Issue relacionado [Issue #57 — Documentar Bitácora del Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/57)
 
-## Issue relacionado
-
-* [[Issue correspondiente a la Bitácora](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/57)]
-
-## Enlaces relacionados
-
-* [[Repositorio principal] (https://github.com/Dev-team-ISPC/petshop-app-mobile)](https://github.com/Dev-team-ISPC/petshop-app-mobile)]
-* [[Issues] (https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)]
-* [[Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)]
-* [[Documento IEEE 830] (https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
-* [[Sprint 1] (https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)]
+Enlaces relacionados
+[Repositorio principal](https://github.com/Dev-team-ISPC/petshop-app-mobile)
+[Issues del proyecto](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)
+[Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
+[Documento IEEE 830](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+[Milestone Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)
 
 ## Estado
 
