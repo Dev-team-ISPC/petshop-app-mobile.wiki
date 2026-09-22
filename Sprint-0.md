@@ -32,7 +32,7 @@ No se realizó una Sprint Review formal. El único resultado producido durante e
 
 ### Evidencia
 
-- [Evidencia Evaluativa III Grupo Dev Team](AGREGAR_ENLACE)
+- [Evidencia Evaluativa III Grupo Dev Team](https://docs.google.com/document/d/1Sv0-jfaYLsTekfBGSrf6Xy53AZmUDTXZ/edit)
 
 ## Retrospective
 
