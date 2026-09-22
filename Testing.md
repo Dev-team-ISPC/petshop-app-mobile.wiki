@@ -6,13 +6,21 @@ Verificar que las funciones seleccionadas para Petshop App Mobile cumplan los re
 
 ### 1.2 Alcance
 
-En Sprint 1 se planifican pruebas de registro, autenticación, roles, mascotas, carnet digital, productos y contacto. La ejecución y sus evidencias se completarán a medida que cada funcionalidad esté disponible.
+Durante el Sprint 1 se planifican pruebas de registro, autenticación JWT, roles, mascotas, carnet digital, agenda y contacto.
+
+Los doce Test Cases iniciales se ejecutarán durante el Sprint 2, cuando se encuentre disponible la aplicación Android y el backend desplegado.
 
 ### 1.3 Fuera de alcance inicial
 
-- Pruebas de carga con múltiples usuarios reales.
-- Integración con servicios externos no implementados.
-- Validación definitiva de JWT mientras continúe la autenticación custom.
+Durante el Sprint 1 quedan fuera del alcance:
+
+- La ejecución de los Test Cases.
+- Las pruebas de carga con múltiples usuarios.
+- Las pruebas sobre el backend desplegado mediante HTTPS.
+- La automatización con Appium.
+- La evaluación definitiva de accesibilidad.
+
+Estas actividades se realizarán durante el Sprint 2.
 
 ### 1.4 Estrategia
 
@@ -24,9 +32,14 @@ En Sprint 1 se planifican pruebas de registro, autenticación, roles, mascotas, 
 
 ### 1.5 Ambiente
 
-- Frontend Angular ejecutado en entorno local o dispositivo/emulador.
-- Backend Django REST y MySQL de prueba.
-- Navegador o dispositivo Android compatible.
+- Aplicación Android nativa desarrollada en Java.
+- Android Studio.
+- Dispositivo físico o emulador con Android 5.0 o superior.
+- Cliente HTTP Retrofit sobre OkHttp.
+- Gson para serialización.
+- Backend Django REST Framework.
+- Autenticación JWT mediante SimpleJWT.
+- Base de datos MySQL.
 - Datos de prueba sin información personal real.
 
 ### 1.6 Criterios de entrada
@@ -35,12 +48,13 @@ En Sprint 1 se planifican pruebas de registro, autenticación, roles, mascotas, 
 - Versión identificable en una rama o commit.
 - Ambiente iniciado y datos de prueba disponibles.
 
-### 1.7 Criterios de salida
+### 1.7 Criterios de salida del Sprint 1
 
-- Los doce casos fueron ejecutados o se justificó su bloqueo.
-- No quedan defectos críticos abiertos para cerrar el Sprint.
-- Cada ejecución tiene estado y evidencia.
-- Los bugs están cargados como Issues y visibles en Testing QA del Kanban.
+- Los doce Test Cases deben quedar planificados.
+- Cada caso debe tener un responsable.
+- Cada caso debe estar vinculado con un requerimiento y una Historia de Usuario.
+- La página Testing debe estar publicada en la Wiki.
+- La ejecución, los resultados, las evidencias y los bugs se completarán durante el Sprint 2.
 
 ### 1.8 Severidad de defectos
 
@@ -177,13 +191,21 @@ Cada integrante diseña y ejecuta dos casos. Quien detecta un defecto crea el Is
 - **Pasos:** intentar abrir directamente la ruta de administración de usuarios.
 - **Resultado esperado:** se deniega el acceso o se redirige a una pantalla autorizada. Un guard que sólo compruebe autenticación y no rol no satisface el caso.
 
-#### TC12 Consulta pública de productos
+#### TC12 Consulta de Agenda
 
-- **RF/US:** RF09 / US08.
-- **Prioridad y tipo:** Media, funcional positivo.
-- **Precondiciones:** Catálogo con productos disponibles; sesión cerrada.
-- **Pasos:** abrir Productos; consultar un producto.
-- **Resultado esperado:** se muestran nombre, descripción, precio y stock sin exigir autenticación para lectura.
+- **RF/US:** RF13 / US13.
+- **Responsable:** Cesar Ramiro Ruggieri.
+- **Prioridad y tipo:** Alta, funcional positivo.
+- **Precondiciones:** Usuario autenticado con una mascota que posea un turno futuro o una vacunación con próxima dosis.
+- **Datos de prueba:** Turno y próxima dosis con fechas futuras.
+- **Pasos:**
+  1. Iniciar sesión.
+  2. Acceder al panel correspondiente.
+  3. Abrir la pantalla Agenda.
+  4. Consultar los registros disponibles.
+- **Resultado esperado:** se muestran las próximas dosis y los turnos futuros ordenados por fecha. No se muestran registros pertenecientes a otros usuarios.
+- **Estado:** No ejecutado.
+- **Evidencia:** Se incorporará durante el Sprint 2.
 
 ## 4 Registro de ejecuciones
 
