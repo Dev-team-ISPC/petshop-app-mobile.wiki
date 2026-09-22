@@ -56,7 +56,8 @@ Organizar el Product Backlog, crear las Issues y el Milestone del Sprint, actual
 
 #### Bloqueos
 
-- Pendiente validar la API del backend.
+- El backend heredado no cumplía los requerimientos de la aplicación móvil, por lo que debió ser reescrito.
+- El desarrollo de las funcionalidades Android fue replanificado para el Sprint 2.
 
 ### Plantilla para las siguientes Daily
 
@@ -78,31 +79,34 @@ Organizar el Product Backlog, crear las Issues y el Milestone del Sprint, actual
 
 ## Review
 
-**Estado:** pendiente de realizar al cierre del Sprint 1.
+Durante la Sprint Review se presentaron:
 
-Cuando se realice, completar:
+- IEEE 830 versión 2.0.
+- Diseños de las Activities.
+- Modelo relacional actualizado.
+- Script de base de datos.
+- Backend reescrito.
+- Implementación de JWT.
+- Plan de Pruebas inicial.
+- Doce Test Cases.
+- Plan de Seguridad.
+- Wiki, Issues y Kanban actualizados.
 
-- Fecha y participantes.
-- Actividades terminadas.
-- Pantallas o funcionalidades demostradas.
-- Documentación presentada.
-- Issues cerradas y pendientes.
-- Observaciones recibidas.
-- Enlace al video de navegación de hasta cinco minutos.
-- Enlace al Anexo II del IEEE 830 con las capturas.
+Las Historias de Usuario funcionales fueron replanificadas para el Sprint 2, cuando se desarrolle la aplicación Android.
 
 ## Retrospective
 
-**Estado:** pendiente de realizar al cierre del Sprint 1.
-
-| Qué funcionó bien | Qué debemos mejorar | Acción para Sprint 2 | Responsable |
-|---|---|---|---|
-| COMPLETAR | COMPLETAR | COMPLETAR | COMPLETAR |
+| Qué funcionó bien | Qué debemos mejorar | Acción para Sprint 2 |
+|---|---|---|
+| Reorganización del proyecto y actualización del alcance | Coordinación de cambios sobre archivos compartidos | Asignar Issues y ramas antes de comenzar cada tarea |
+| Revisión conjunta del IEEE 830 | Evitar documentación basada en el sistema web anterior | Utilizar el IEEE 830 versión 2.0 como fuente de referencia |
+| Distribución de tareas mediante Issues | Integración tardía de aportes individuales | Realizar Pull Requests pequeños y revisiones frecuentes |
+| Reescritura del backend | Validar antes el contrato de la API | Congelar campos, tipos y URLs antes de desarrollar Android |
 
 ## Documentación y evidencias
 
-- [IEEE 830](https://docs.google.com/document/d/1QxIG9dA98I5ASoVklfM6YfE4i4MlhxiH/edit?usp=sharing&ouid=113671147371655243826&rtpof=true&sd=true)
-- [Documento de Ciberseguridad](https://docs.google.com/document/d/1ya8T_t_RSZDmOsG1vNWVWRDl039tSZMJ/edit?usp=sharing&ouid=113671147371655243826&rtpof=true&sd=true)
+- [IEEE 830 versión 2.0](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+- [Documento de Ciberseguridad](https://drive.google.com/file/d/1ZJjG7XaDVn0OreO8f5tTthOGi7NgKyjL/view?usp=sharing)
 - [Testing](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Testing)
 - [Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
 - [Milestone Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)
