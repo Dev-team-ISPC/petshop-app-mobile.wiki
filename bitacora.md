@@ -27,11 +27,11 @@ La bitácora contiene:
 
 ## Enlaces relacionados
 
-* [Repositorio principal (https://github.com/Dev-team-ISPC/petshop-app-mobile)](https://github.com/Dev-team-ISPC/petshop-app-mobile)]
-* [Issues (https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)]
-* [Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)]
-* [Documento IEEE 830 (https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
-* [Sprint 1 (https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)]
+* [[Repositorio principal] (https://github.com/Dev-team-ISPC/petshop-app-mobile)](https://github.com/Dev-team-ISPC/petshop-app-mobile)]
+* [[Issues] (https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)]
+* [[Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)]
+* [[Documento IEEE 830] (https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+* [[Sprint 1] (https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)]
 
 ## Estado
 
