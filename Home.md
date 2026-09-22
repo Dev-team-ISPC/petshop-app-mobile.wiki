@@ -2,11 +2,49 @@
 
 Bienvenidos a la Wiki de **Petshop App Mobile**, proyecto desarrollado por estudiantes de la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
 
-## Descripción del proyecto
+## Descripción
 
-Petshop App Mobile es una libreta digital para mascotas que permite centralizar y consultar información sobre cada animal, sus vacunas, próximas dosis, turnos y otros registros relevantes.
+Petshop App Mobile es una aplicación Android nativa que funciona como libreta sanitaria digital para mascotas.
 
-La aplicación busca facilitar el seguimiento de las mascotas y permitir el acceso a la información desde dispositivos móviles. El sistema contempla diferentes tipos de usuario, como clientes, veterinarios y administradores.
+La aplicación permite gestionar mascotas, consultar su carnet sanitario, registrar vacunaciones, solicitar turnos veterinarios y consultar una agenda con próximas dosis y turnos.
+
+El sistema cuenta con acceso diferenciado para clientes, veterinarios y administradores, y consume una API REST desarrollada en Django.
+
+> La aplicación móvil no incluye catálogo de productos, carrito ni funciones de comercio electrónico.
+
+## Alcance tecnológico
+
+### Aplicación móvil
+
+- Android Studio.
+- Java.
+- Android 5.0, API 21, o superior.
+- Retrofit y OkHttp.
+- Gson.
+- Navegación mediante Activities e Intents.
+
+### Backend
+
+- Django 6.
+- Django REST Framework.
+- Autenticación JWT mediante SimpleJWT.
+- MySQL.
+- Autorización por rol y propiedad de los recursos.
+
+## Funcionalidades principales
+
+- Registro e inicio de sesión.
+- Panel personalizado según el rol.
+- Gestión de mascotas.
+- Carnet sanitario digital.
+- Registro y consulta de vacunaciones.
+- Solicitud y gestión de turnos.
+- Agenda de próximas dosis y turnos.
+- Gestión del perfil.
+- Formulario de contacto.
+- Sección institucional con contenido multimedia.
+- Administración de usuarios y servicios.
+- Eliminación de cuenta y datos asociados.
 
 ## Equipo de desarrollo
 
@@ -21,79 +59,53 @@ La aplicación busca facilitar el seguimiento de las mascotas y permitir el acce
 
 ## Organización del proyecto
 
-El proyecto se gestiona mediante la metodología Scrum. Para cada Sprint se documentan las siguientes ceremonias:
+El proyecto se gestiona mediante Scrum, utilizando:
 
-- Sprint Planning.
-- Daily Scrum.
-- Sprint Review.
-- Sprint Retrospective.
+- GitHub Issues.
+- Milestones.
+- Tablero Kanban.
+- Pull Requests.
+- Wiki.
+- Bitácora de trabajo.
+- Documento IEEE 830.
 
-También se utilizan GitHub Issues, Milestones y un tablero Kanban para registrar y seguir las Historias de Usuario, tareas, pruebas, documentación y errores.
+Cada Sprint registra las ceremonias Planning, Daily, Review y Retrospective.
 
 ## Sprints
 
 - [[Sprint 0]]
 - [[Sprint 1]]
+- [[Sprint 2]]
 
-## Documentación
+## Documentación del proyecto
 
-- [Documento IEEE 830](EN PROCESO)
+- [[Documentación]]
+- [[Bitácoras]]
 - [[Testing]]
 - [[Ciberseguridad]]
-- [Tablero Kanban](AGREGAR_ENLACE_AL_KANBAN)
+- [Documento IEEE 830](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+- [Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
 - [Milestones](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestones)
 - [Issues](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)
 
-El documento IEEE 830 contiene los requerimientos funcionales y no funcionales, el Product Backlog, las Historias de Usuario, los criterios de aceptación, la trazabilidad y los anexos del proyecto.
-
-## Testing
-
-En la sección [[Testing]] se registra:
-
-- Plan de Pruebas inicial.
-- Casos de prueba.
-- Resultados obtenidos.
-- Evidencias.
-- Reporte de bugs.
-- Issues vinculadas con los errores detectados.
-
-## Ciberseguridad
-
-En la sección [[Ciberseguridad]] se encuentra:
-
-- Análisis de los principios de confidencialidad, integridad y disponibilidad.
-- Vulnerabilidades identificadas.
-- Plan de Seguridad.
-- Políticas y medidas propuestas.
-- Diseño de autenticación mediante JWT.
-- Enlaces a los documentos del equipo.
-
-## Repositorios
+## Repositorios relacionados
 
 - [Petshop App Mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile): repositorio principal de Proyecto Integrador II.
-- [Petshop App](https://github.com/Dev-team-ISPC/petshop-app): proyecto del módulo Programador Web del primer cuatrimestre.
-- [AplicacionMovil](https://github.com/Dev-team-ISPC/AplicacionMovil): actividades y prácticas de la asignatura Aplicaciones Móviles.
+- [Petshop App](https://github.com/Dev-team-ISPC/petshop-app): sistema web desarrollado durante el módulo anterior.
+- [AplicacionMovil](https://github.com/Dev-team-ISPC/AplicacionMovil): actividades prácticas de Aplicaciones Móviles.
 
-## Tecnologías utilizadas
-
-- Angular.
-- TypeScript.
-- HTML y CSS.
-- Django.
-- Django REST Framework.
-- MySQL.
-- Git y GitHub.
+El sistema web Angular del módulo anterior permanece como un proyecto separado y no forma parte del alcance de la aplicación Android.
 
 ## Estado del proyecto
 
-El proyecto se encuentra en desarrollo incremental. Los avances, tareas pendientes, pruebas y decisiones del equipo se registran en las páginas correspondientes a cada Sprint y en el tablero Kanban.
+El Sprint 1 se concentró en:
 
-## Enlaces principales
+- Análisis y documentación.
+- Diseño de las pantallas.
+- Actualización del modelo de datos.
+- Reescritura del backend.
+- Implementación de JWT.
+- Planificación de pruebas.
+- Plan de Seguridad.
 
-| Recurso | Enlace |
-|---|---|
-| Repositorio principal | [Petshop App Mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile) |
-| Kanban | [Abrir tablero](https://github.com/orgs/Dev-team-ISPC/projects/1) |
-| IEEE 830 | [Abrir documento](EN PROCESO) |
-| Testing | [[Testing]] |
-| Ciberseguridad | [[Ciberseguridad]] |
+El desarrollo de la aplicación Android y la ejecución de las pruebas se concentran en el Sprint 2.
