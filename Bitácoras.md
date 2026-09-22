@@ -2,33 +2,35 @@
 
 ## Descripción
 
-En esta sección se encuentra la documentación interna o “documentación sucia” utilizada por el equipo durante el Sprint 1 de Petshop App Mobile.
+En esta sección se encuentra la documentación interna o “documentación sucia” utilizada por el equipo durante el Sprint 1.
 
 La bitácora contiene:
 
-* Anotaciones de trabajo.
-* Registros de reuniones.
-* Participantes de cada reunión.
-* Decisiones tomadas por el equipo.
-* Actividades realizadas.
-* Tareas y correcciones pendientes.
-* Documentos colaborativos utilizados.
-* Acuerdos sobre Issues, commits y organización del repositorio.
+- Anotaciones de trabajo.
+- Registros de reuniones.
+- Participantes.
+- Decisiones tomadas.
+- Actividades realizadas.
+- Tareas pendientes.
+- Documentos colaborativos.
+- Acuerdos sobre Issues, commits y organización.
 
-Documento de la Bitácora
-[Abrir Bitácora de trabajo del Sprint 1](https://docs.google.com/document/d/1riKSZn3TF7HOO6M_r1yird3V92ILlcVcgVzHWb9YrAw/edit?usp=sharing)
+## Documento de la Bitácora
 
-El documento debe contar con permisos de visualización o comentario para permitir su revisión.
+- [Abrir Bitácora de trabajo del Sprint 1](https://docs.google.com/document/d/1riKSZn3TF7HOO6M_r1yird3V92ILlcVcgVzHWb9YrAw/edit?usp=sharing)
 
-Issue relacionado [Issue #57 — Documentar Bitácora del Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/57)
+## Issue relacionado
 
-Enlaces relacionados
-[Repositorio principal](https://github.com/Dev-team-ISPC/petshop-app-mobile)
-[Issues del proyecto](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)
-[Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
-[Documento IEEE 830](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
-[Milestone Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)
+- [Issue #57 — Documentar Bitácora del Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/57)
 
-## Estado
+## Evidencia
 
-La bitácora permanecerá disponible como evidencia del proceso de trabajo realizado por el equipo durante el Sprint 1.
+Arrastrar aquí una captura de Google Docs o de la herramienta colaborativa utilizada por el equipo.
+
+## Enlaces relacionados
+
+- [Repositorio principal](https://github.com/Dev-team-ISPC/petshop-app-mobile)
+- [Issues](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)
+- [Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
+- [IEEE 830 versión 2.0](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+- [[Sprint 1]]
