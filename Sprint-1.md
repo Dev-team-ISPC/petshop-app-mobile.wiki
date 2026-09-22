@@ -6,18 +6,18 @@ En el Sprint 1 se retomó el proyecto después de la incorporación de los nuevo
 
 | Campo | Información |
 |---|---|
-| Objetivo | Reorganizar el proyecto, actualizar el Product Backlog y preparar la documentación y las Activities correspondientes al Sprint 1 |
-| Fecha de inicio | 13/09/2026 |
-| Fecha de cierre | 15/09/2026 |
+| Objetivo | Actualizar el alcance del proyecto, diseñar las Activities, revisar el modelo de datos, reescribir el backend, implementar JWT y preparar la documentación de Testing y Ciberseguridad |
+| Fecha de inicio | 15/09/2026 |
+| Fecha de cierre | 22/09/2026 |
 | Milestone | [Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2) |
 | Scrum Master | Francisco Junco |
 | Integrantes | Claudio Nicolas Audicio, Francisco Junco, Lautaro Ancillotti, Maximiliano Fernandez, Carlos Ferri del Castillo y Cesar Ramiro Ruggieri |
 
 ## Planning
 
-### 13/09/2026 Reunión del equipo
+### 13/09/2026 — Reunión previa de coordinación
 
-Se realizó una reunión general para retomar el proyecto y coordinar el trabajo del Sprint 1.
+Antes del comienzo formal del Sprint 1, el equipo se reunió para retomar el proyecto, revisar las tareas pendientes y coordinar las siguientes actividades.
 
 ### Temas tratados
 
@@ -108,17 +108,20 @@ Cuando se realice, completar:
 - [Milestone Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestone/2)
 - [Video de navegación](X)
 
-## Checklist de cierre
+## Resultados del Sprint 1
 
-- [ ] Review realizada.
-- [ ] Retrospective realizada.
-- [ ] Activities navegables.
-- [ ] Pantalla de Contacto incluida.
-- [ ] API del backend validada.
-- [ ] Plan de Pruebas publicado.
-- [ ] Doce Test Cases publicados.
-- [ ] Ciberseguridad publicada.
-- [ ] IEEE 830 actualizado y vinculado.
-- [ ] Issues y Kanban actualizados.
-- [ ] Incremento integrado en `main`.
-- [ ] Todos los integrantes tienen contribuciones.
+Durante el Sprint 1 se realizaron las siguientes actividades:
+
+- Revisión y actualización del alcance del proyecto.
+- Elaboración del IEEE 830 versión 2.0.
+- Diseño de las Activities de la aplicación.
+- Revisión del modelo relacional.
+- Actualización del script de la base de datos.
+- Reescritura del backend para atender los requerimientos móviles.
+- Implementación de autenticación JWT.
+- Implementación de autorización por rol y propiedad.
+- Planificación de doce Test Cases.
+- Actualización del Plan de Seguridad.
+- Creación y actualización de Issues.
+- Organización del tablero Kanban.
+- Replanificación de las Historias de Usuario para Sprint 2.
