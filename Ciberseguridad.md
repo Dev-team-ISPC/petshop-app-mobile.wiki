@@ -1,20 +1,35 @@
-## Plan de Seguridad (Estado: Diseñado / Planificado)
+# Ciberseguridad
 
-El equipo realizó un análisis inicial de seguridad del proyecto Petshop App Mobile, considerando los principios de Confidencialidad, Integridad y Disponibilidad (CIA), y vulnerabilidades asociadas a OWASP Top 10.
+## Plan de Seguridad
 
-## Principales medidas planificadas
+El Plan de Seguridad de Petshop App Mobile se basa en los principios de confidencialidad, integridad y disponibilidad, junto con las buenas prácticas de OWASP.
 
-- Variables de entorno para secretos.
-- DEBUG deshabilitado en producción.
-- Configuración restrictiva de CORS.
-- Autenticación para endpoints privados.
-- Autorización y validación de propiedad de recursos.
-- Revisión periódica de dependencias.
-- Contraseñas robustas y almacenadas mediante hash.
-- Access Token y Refresh Token.
-- Control de sesiones.
-- SSL/TLS.
-- Auditorías de seguridad.
+El backend fue reescrito e incorpora autenticación JWT, autorización según el rol y validación de propiedad de los recursos.
+
+## Estado de las medidas de seguridad
+
+### Medidas implementadas
+
+- Autenticación JWT mediante Django REST Framework SimpleJWT.
+- Access token con una duración de 60 minutos.
+- Refresh token con una duración de 7 días.
+- Rotación y revocación de refresh tokens.
+- Autorización según el rol del usuario.
+- Validación de propiedad de los recursos.
+- Contraseñas almacenadas mediante hash.
+- Política de contraseñas validada en el backend.
+- Secretos almacenados mediante variables de entorno.
+- `DEBUG` deshabilitado por defecto.
+- Configuración explícita de los orígenes permitidos mediante CORS.
+- Limitación de solicitudes en registro, inicio de sesión y contacto.
+
+### Medidas pendientes para Sprint 2
+
+- Despliegue del backend mediante HTTPS con certificado válido.
+- Registro de auditoría de accesos.
+- Sistema de gestión de riesgos.
+- Definición de frecuencia y responsables para cada política.
+- Procedimiento de respaldo y recuperación de la base de datos.
 
 ## Objetivo
 
@@ -38,33 +53,47 @@ Proteger los datos de cuentas, credenciales y registros asociados a las mascotas
 
 ## Autenticación
 
-### Estado actual
+El sistema implementa autenticación JWT mediante Django REST Framework SimpleJWT.
 
-El backend utiliza una autenticación custom que cubre registro e inicio de sesión básicos. No debe describirse como JWT implementado.
+Cuando un usuario inicia sesión correctamente, el backend entrega:
+
+- Un access token de corta duración.
+- Un refresh token utilizado para renovar la sesión.
+
+El access token se envía en las solicitudes privadas mediante el encabezado:
+
+`Authorization: Bearer <access_token>`
+
+Cuando el usuario cierra sesión, el refresh token se revoca para impedir su reutilización.
+
+La autenticación se complementa con controles de autorización según el rol y la propiedad de los recursos.
 
 ### Diseño propuesto
 
 Se propone usar JWT con Django REST Framework SimpleJWT porque la aplicación cliente consume una API REST y necesita presentar una credencial en solicitudes posteriores sin reenviar la contraseña. El diseño debe contemplar access token de corta duración, refresh token, expiración, revocación o rotación según la configuración elegida y transmisión por HTTPS.
 
-### Contraseñas
+## Política de contraseñas
 
-- Al menos ocho caracteres como requisito inicial, sujeto a revisión del equipo.
-- Validación del lado servidor.
-- Almacenamiento mediante hash del framework.
-- Nunca registrar ni devolver la contraseña.
-- Mensajes de autenticación que no revelen si el correo o la contraseña fue el dato incorrecto.
+Las contraseñas deben cumplir las siguientes condiciones:
+
+- Más de ocho caracteres.
+- Al menos una letra mayúscula.
+- Al menos una letra minúscula.
+- Al menos un número.
+- Al menos un carácter especial.
+
+La validación se realiza en el backend y las contraseñas se almacenan mediante hash. El sistema nunca registra, almacena ni devuelve contraseñas en texto plano.
 
 ## Issues vinculadas
 
-- #SEC01 Variables de entorno.
-- #SEC02 DEBUG por ambiente.
-- #SEC03 CORS restrictivo.
-- #SEC04 Autenticación de endpoints.
-- #SEC05 Autorización por propietario y rol.
-- #SEC06 Auditoría de dependencias.
-- #SEC07 Migración a JWT.
-- #SEC08 Política de contraseñas.
-- #SEC09 Respaldo y recuperación.
+- [#25 — Proteger secretos mediante variables de entorno](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/25)
+- [#26 — Configurar DEBUG mediante el entorno](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/26)
+- [#27 — Restringir la configuración CORS](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/27)
+- [#28 — Proteger endpoints privados](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/28)
+- [#29 — Implementar autorización por propietario y rol](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/29)
+- [#30 — Revisar dependencias](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/30)
+- [#31 — Configurar expiración y revocación de JWT](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/31)
+- [#32 — Implementar política de contraseñas](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/32)
 
 ## Evidencias de implementación
 
