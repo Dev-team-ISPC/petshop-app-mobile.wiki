@@ -1,25 +1,55 @@
 # Documentación del proyecto
 
-## Documento principal
+Esta página es el índice central de la documentación de Petshop App Mobile. Cada documento tiene su versión, su responsable y su enlace.
 
-La documentación formal de Petshop App Mobile se encuentra en la Especificación de Requisitos de Software IEEE 830.
+> Los documentos de Google Drive están compartidos con permiso de visualización para cualquier persona que tenga el enlace.
 
-- [Abrir Especificación de Requisitos de Software IEEE 830](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing)
+## Documentos formales
+
+| Documento | Versión | Responsable | Enlace |
+|---|---|---|---|
+| Especificación de Requisitos de Software (IEEE 830) | 3.0 · Sprint 2 | Carlos Ferri del Castillo | [Abrir](https://docs.google.com/document/d/1tNxQCwJhRBz5yU1AFkkVnXpWV_L6Qbd_bNEh_NecHSw/edit?usp=sharing) |
+| Plan de Pruebas (IEEE 829) | 2.0 · Sprint 2 | Maximiliano Fernandez | [Abrir](https://docs.google.com/document/d/11p9_oaVd5-zvhFHr1-tuewePfM13K_BgU-7VuuHzkX8/edit?usp=sharing) |
+| Test Cases y matriz de trazabilidad | 2.0 · Sprint 2 | Equipo: cada integrante carga sus casos (coordina Maximiliano Fernandez) | [Abrir](https://docs.google.com/spreadsheets/d/1t8b-YALLPzPCYl_eKObw5WaSQCWDLmiNfN3-B3t4wMI/edit?usp=sharing) |
+| Plan de Seguridad | Sprint 1 | Francisco Junco | [Abrir](https://drive.google.com/file/d/1ZJjG7XaDVn0OreO8f5tTthOGi7NgKyjL/view?usp=sharing) |
+| Bitácora de trabajo | Sprint 1 | Equipo | [Abrir](https://docs.google.com/document/d/1riKSZn3TF7HOO6M_r1yird3V92ILlcVcgVzHWb9YrAw/edit?usp=sharing) |
+| Evidencia Evaluativa III | Sprint 0 | Equipo | [Abrir](https://docs.google.com/document/d/1Sv0-jfaYLsTekfBGSrf6Xy53AZmUDTXZ/edit) |
+
+## Páginas de la Wiki
+
+| Página | Contenido |
+|---|---|
+| [[Testing]] | Estrategia de pruebas, tests automatizados, casos manuales y resultados |
+| [[Ciberseguridad]] | Políticas, controles implementados y verificados, y hallazgos |
+| [[Accesibilidad]] | Auditoría, correcciones y verificación de accesibilidad |
+| [[Sprint 0]] · [[Sprint 1]] · [[Sprint 2]] | Ceremonias, avance y resultados de cada Sprint |
+| [[Bitácoras]] | Documentación interna de trabajo del equipo |
+
+## Entregables de software
+
+| Entregable | Enlace |
+|---|---|
+| APK firmado v1.0.0 | [Release v1.0.0 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
+| README del proyecto | [README](https://github.com/Dev-team-ISPC/petshop-app-mobile#readme) |
+| Colección de Postman | [`tests/api`](https://github.com/Dev-team-ISPC/petshop-app-mobile/tree/main/tests/api) |
+| Integración continua | [GitHub Actions](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions) |
+| Tablero y seguimiento | [Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1) · [Milestones](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestones) · [Issues](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues) |
+
+## Datos del proyecto
 
 | Campo | Información |
 |---|---|
 | Proyecto | Petshop App Mobile |
-| Versión actual | 2.0 |
-| Fecha de revisión | 20/09/2026 |
+| Versión de la aplicación | 1.0.0 |
+| Fecha de cierre del Sprint 2 | 14/10/2026 |
 | Equipo | Dev Team ISPC |
-| Plataforma | Aplicación Android nativa |
+| Plataforma | Aplicación Android nativa (Java) |
 | Backend | Django REST Framework |
 | Autenticación | JWT mediante SimpleJWT |
 | Base de datos | MySQL |
+| Despliegue | Render, con HTTPS |
 
-> El documento debe contar con permisos de visualización o comentario para permitir su revisión.
-
-## Alcance actualizado
+## Alcance
 
 Petshop App Mobile es una libreta sanitaria digital para mascotas desarrollada como aplicación Android nativa.
 
@@ -38,26 +68,13 @@ La aplicación permite:
 - Gestionar usuarios y servicios como administrador.
 - Eliminar la cuenta y los datos asociados.
 
-## Cambios respecto de la versión 1.0
-
-- Se excluyeron el catálogo de productos, el carrito y las funciones comerciales.
-- La aplicación móvil se especifica como Android nativa desarrollada en Java.
-- El frontend Angular pertenece al sistema web anterior y queda fuera del alcance móvil.
-- Se incorporó la entidad Servicio.
-- Se incorporó la pantalla Agenda.
-- El backend fue reescrito para atender los requerimientos móviles.
-- Se implementó autenticación JWT.
-- Se implementó autorización por rol y propiedad.
-- Se agregaron requerimientos de accesibilidad, despliegue y protección de datos.
-- Las Historias de Usuario funcionales fueron replanificadas para Sprint 2.
-
 ## Arquitectura
 
 La solución se compone de:
 
 1. Aplicación Android nativa desarrollada en Java.
 2. Comunicación HTTP mediante Retrofit y OkHttp.
-3. API REST desarrollada con Django REST Framework.
+3. API REST desarrollada con Django REST Framework, desplegada en Render con HTTPS.
 4. Autenticación mediante access token y refresh token.
 5. Persistencia de datos en MySQL.
 
@@ -75,17 +92,17 @@ La aplicación envía información entre Activities mediante extras de los Inten
 
 Las entidades Producto y Categoría permanecen únicamente como herencia del sistema web anterior.
 
-## Documentación complementaria
+## Cambios de alcance respecto de la versión 1.0 (definidos en el Sprint 1)
 
-- [[Testing]]
-- [[Ciberseguridad]]
-- [[Bitácoras]]
-- [[Sprint 0]]
-- [[Sprint 1]]
-- [[Sprint 2]]
-- [Tablero Kanban](https://github.com/orgs/Dev-team-ISPC/projects/1)
-- [Issues](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues)
-- [Milestones](https://github.com/Dev-team-ISPC/petshop-app-mobile/milestones)
+- Se excluyeron el catálogo de productos, el carrito y las funciones comerciales.
+- La aplicación móvil se especifica como Android nativa desarrollada en Java.
+- El frontend Angular pertenece al sistema web anterior y queda fuera del alcance móvil.
+- Se incorporó la entidad Servicio.
+- Se incorporó la pantalla Agenda.
+- El backend fue reescrito para atender los requerimientos móviles.
+- Se implementó autenticación JWT.
+- Se implementó autorización por rol y propiedad.
+- Se agregaron requerimientos de accesibilidad, despliegue y protección de datos.
 
 ## Anexos del IEEE 830
 
@@ -99,12 +116,12 @@ Las entidades Producto y Categoría permanecen únicamente como herencia del sis
 
 - Capturas de las Activities.
 - Estados de las pantallas según el rol.
-- Video de navegación.
+- Videos de navegación y de autenticación.
 
 ### Anexo III
 
 - Plan de Pruebas.
-- Test Cases.
+- Test Cases y matriz de trazabilidad.
 - Plan de Seguridad.
 - Colección de Postman.
 - Wiki.
