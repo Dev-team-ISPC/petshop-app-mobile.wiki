@@ -23,9 +23,30 @@ La bitácora contiene:
 
 - [Issue #57 — Documentar Bitácora del Sprint 1](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues/57)
 
-## Evidencia
 
-Arrastrar aquí una captura de Google Docs o de la herramienta colaborativa utilizada por el equipo.
+# Bitácora de trabajo — Sprint 2
+
+## Descripción
+
+En esta sección se encuentra la documentación interna o “documentación sucia” utilizada por el equipo durante el Sprint 2.
+
+La bitácora contiene:
+
+- Anotaciones de trabajo.
+- Registros de coordinación y reuniones asincrónicas.
+- Participantes y distribución de responsabilidades.
+- Decisiones tomadas.
+- Actividades realizadas.
+- Tareas pendientes.
+- Documentos colaborativos.
+- Acuerdos sobre Issues, commits y organización.
+- Dificultades de disponibilidad y coordinación del equipo.
+- Utilización de herramientas de inteligencia artificial como apoyo al desarrollo y la documentación.
+- Resultados y retrospectiva del Sprint.
+
+## Documento de la Bitácora
+
+- [Abrir Bitácora de trabajo del Sprint 2](https://docs.google.com/document/d/10b2SBiYFZdaMfdMjxpwbxcTZANmIsElpbNi3i4578gQ/edit)
 
 ## Enlaces relacionados
 
