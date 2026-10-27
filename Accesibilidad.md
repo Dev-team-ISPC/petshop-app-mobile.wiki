@@ -41,7 +41,17 @@
 
 ### Después de la corrección
 
-Las capturas con la versión 1.0.1 se agregan junto con la Release.
+Versión 1.0.1 ([Release v1.0.1-sprint2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2)), emulador Pixel 7 Pro · Android 13, 27/10/2026.
+
+| Hallazgo | Antes (v1.0.0) | Después (v1.0.1) |
+|---|---|---|
+| **BUG-ACC-04** · Carnet, cliente, letra grande | [📷 subtítulo cortado](https://drive.google.com/file/d/1w7qa0qci9vDMlKjAA_uITI4AsqmHAONn/view) | [📷 «Carnet de Rocco» y la franja completa](https://drive.google.com/file/d/11gU3pKlPd64TB9k02pzUQfQ8cXZjyBFf/view) |
+| **BUG-ACC-04** · Carnet, veterinario, letra grande | [📷 el dueño no se lee](https://drive.google.com/file/d/1wGQBvEoynUxCedJEysYLJGauN6VwFMuh/view) | [📷 «Perro · Labrador · Dueño: Juan Pérez» completo](https://drive.google.com/file/d/1ujZQymqXB424X3lvWiZ5Jsvy_FarKR1B/view) |
+| **BUG-ACC-04** · Carnet, cliente, letra normal | [📷 título y subtítulo en la barra](https://drive.google.com/file/d/1dfbIlSSJEW5LXS0C2gaAbknz31YGdkI6/view) | [📷 una línea en la barra y franja de datos](https://drive.google.com/file/d/1ANKVI72eAWFwYagl5KCenwYW3v8q5M4I/view) |
+| **BUG-ACC-01** · Botón + | [📷 verde agua, 1,77:1](https://drive.google.com/file/d/1qAlrBeMyGXy6bekyAdwaGd4Q9_78ensd/view) | [📷 azul, 5,17:1](https://drive.google.com/file/d/1RHxUBVubW6i7JInktDl7cmqA7FN4lEqh/view) |
+| **BUG-ACC-03** · Error del login | Hallazgo de TalkBack, sin captura | [📷 mensaje de error](https://drive.google.com/file/d/1CJaObOcvfq7h4H4wVZNNmjJK1jwixtpn/view) · ahora con `accessibilityLiveRegion`, que hace que TalkBack lo anuncie |
+
+En la captura de Mis mascotas todavía se ven los íconos ▶ grises: es BUG-ACC-05, que sigue abierto.
 
 ## 3. Avisos del Scanner que no son hallazgos
 
