@@ -19,6 +19,7 @@ El sistema cuenta con acceso diferenciado para clientes, veterinarios y administ
 | Recurso | Enlace |
 |---|---|
 | APK y notas de la versión | [Release v1.0.1 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2) · anterior: [v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
+| Videos | [Demostración de la app](https://drive.google.com/file/d/16c9s9x3hpeIohC30naFHlJGf9KNXWGHz/view) · [Autenticación y autorización](https://drive.google.com/file/d/1WFYJksobAN51jrYDFnHipjOuClYiccB4/view) |
 | API desplegada | `https://petshop-api-sk23.onrender.com/api/` (plan gratuito: puede tardar hasta un minuto en responder la primera vez) |
 | Repositorio | [petshop-app-mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile) |
 | Índice de documentos | [[Documentación]] |
