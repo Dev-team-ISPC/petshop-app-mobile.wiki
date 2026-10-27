@@ -2,7 +2,7 @@
 
 Bienvenidos a la Wiki de **Petshop App Mobile**, proyecto desarrollado por estudiantes de la Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
 
-> **Versión actual: v1.0.0 · Cierre del Sprint 2.** [Descargar el APK](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) (Android 5.0 o superior).
+> **Versión actual: v1.0.1 · Sprint 2, con las correcciones de las devoluciones.** [Descargar el APK](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2) (Android 5.0 o superior).
 
 ## Descripción
 
@@ -18,7 +18,7 @@ El sistema cuenta con acceso diferenciado para clientes, veterinarios y administ
 
 | Recurso | Enlace |
 |---|---|
-| APK y notas de la versión | [Release v1.0.0 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
+| APK y notas de la versión | [Release v1.0.1 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2) · anterior: [v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
 | API desplegada | `https://petshop-api-sk23.onrender.com/api/` (plan gratuito: puede tardar hasta un minuto en responder la primera vez) |
 | Repositorio | [petshop-app-mobile](https://github.com/Dev-team-ISPC/petshop-app-mobile) |
 | Índice de documentos | [[Documentación]] |
@@ -102,7 +102,7 @@ Cada Sprint registra las ceremonias Planning, Daily, Review y Retrospective.
 |---|---|
 | [[Sprint 0]] | Conformación del equipo y Evidencia Evaluativa III |
 | [[Sprint 1]] | Análisis, documentación, reescritura del backend y JWT |
-| [[Sprint 2]] | Desarrollo de la app Android, testing automatizado, seguridad, accesibilidad y release v1.0.0 |
+| [[Sprint 2]] | Desarrollo de la app Android, testing automatizado, seguridad, accesibilidad y releases v1.0.0 y v1.0.1 |
 
 ## Documentación del proyecto
 
@@ -127,7 +127,8 @@ Al cierre del Sprint 2 (14/10/2026):
 - Aplicación Android completa, integrada con la API desplegada en Render mediante HTTPS y JWT.
 - Roles cliente, veterinario y administrador, con autorización validada en el backend.
 - Registros de seguridad en el backend.
-- 122 tests automatizados y 53 pedidos de Postman ejecutados en la integración continua.
-- APK firmado y publicado en el [Release v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2).
+- 130 tests automatizados (96 unitarios, 11 de red, 7 de Espresso y 16 del backend) y 53 pedidos de Postman en la integración continua.
+- APK firmado y publicado en el [Release v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) (14/10/2026).
+- Correcciones de las devoluciones (26 y 27/10/2026): carnet, IDOR, minimización de datos, auditoría de accesibilidad con 7 hallazgos y video de autenticación. [Release v1.0.1](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2).
 
 El detalle de lo realizado, las ceremonias y los pendientes para el Sprint 3 se encuentra en [[Sprint 2]].

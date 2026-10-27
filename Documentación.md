@@ -29,7 +29,7 @@ Esta página es el índice central de la documentación de Petshop App Mobile. C
 
 | Entregable | Enlace |
 |---|---|
-| APK firmado v1.0.0 | [Release v1.0.0 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
+| APK firmado v1.0.1 | [Release v1.0.1 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2) · anterior: [v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
 | README del proyecto | [README](https://github.com/Dev-team-ISPC/petshop-app-mobile#readme) |
 | Colección de Postman | [`tests/api`](https://github.com/Dev-team-ISPC/petshop-app-mobile/tree/main/tests/api) |
 | Integración continua | [GitHub Actions](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions) |
@@ -40,7 +40,7 @@ Esta página es el índice central de la documentación de Petshop App Mobile. C
 | Campo | Información |
 |---|---|
 | Proyecto | Petshop App Mobile |
-| Versión de la aplicación | 1.0.0 |
+| Versión de la aplicación | 1.0.1 |
 | Fecha de cierre del Sprint 2 | 14/10/2026 |
 | Equipo | Dev Team ISPC |
 | Plataforma | Aplicación Android nativa (Java) |

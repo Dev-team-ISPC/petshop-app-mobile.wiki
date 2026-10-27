@@ -229,13 +229,13 @@ Los reportes HTML quedan como **artefactos** de cada ejecución (pestaña Action
 
 | Suite | Fecha | Versión | Resultado | Evidencia |
 |---|---|---|---|---|
-| Unitarios y de red (app) | 14/10/2026 | `main` · tag `v1.0.0-sprint2` | **107 / 107** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/38662790917) |
+| Unitarios y de red (app) | 27/10/2026 | `main` · tag `v1.0.1-sprint2` | **107 / 107** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/40504218748) |
 | Espresso + ATF | 13/10/2026 | Ramas del Sprint 2 sobre `develop`, emulador Pixel 7 Pro API 33 | **7 / 7** ✅, 0 errores de accesibilidad | Reporte HTML de Gradle (ejecución local) |
 | Espresso por integrante | 14/10/2026 | Cada flujo en su Pull Request (#148, #150, #151) | ✅ en cada PR | Reporte HTML de Gradle de cada PR |
 | Backend | 26/10/2026 | `develop` después del PR #156 | **16 / 16** ✅ (incluye los 7 de IDOR) | [Ejecución del pipeline](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/40422385353) |
 | Espresso del carnet y del login | 26/10/2026 | PR #158, emulador Pixel 7 Pro API 33 | **4 / 4** ✅ | Reporte HTML de Gradle (ejecución local, script del PR) |
 | Accesibilidad manual | 26/10/2026 | APK v1.0.0, Motorola moto g31 (Android 12) | Scanner en 8 pantallas y TalkBack: **7 hallazgos** | [Informe de Accesibilidad](Accesibilidad) |
-| Newman | 14/10/2026 | `main` · tag `v1.0.0-sprint2` | **53 pedidos, 247 verificaciones, 0 fallas** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/38662790917) |
+| Newman | 27/10/2026 | `main` · tag `v1.0.1-sprint2` | **53 pedidos, 247 verificaciones, 0 fallas** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/40504218748) |
 | APK firmado (prueba de humo) | 14/10/2026 | Release v1.0.0 | Login inválido y válido, Mis mascotas, carnet, sesión persistente y cierre de sesión ✅ | [Release v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
 | Casos manuales | 14/10/2026 | Release v1.0.0 | En ejecución: cada integrante carga sus casos y resultados | Hojas **Resumen** y **Casos** de la [planilla](https://docs.google.com/spreadsheets/d/1t8b-YALLPzPCYl_eKObw5WaSQCWDLmiNfN3-B3t4wMI/edit?usp=sharing) |
 
