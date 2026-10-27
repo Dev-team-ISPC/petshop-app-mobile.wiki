@@ -99,14 +99,11 @@ El trabajo se organizó de manera colaborativa, utilizando el repositorio de Git
 | Pruebas de API | 0 fallas |
 | Entregables | APK y video de demostración |
 
-## 📄 Póster académico
+## 📄 Proyecto ABP y Póster académico 
 
-El póster ABP reúne la problemática, los objetivos, la fundamentación, la hipótesis, las tecnologías, las etapas de desarrollo y los resultados del proyecto.
+El proyecto ABP y póster ABP reúne la problemática, los objetivos, la fundamentación, la hipótesis, las tecnologías, las etapas de desarrollo y los resultados del proyecto.
 
-**Documento:** `Poster_ABP_Petshop_App_Mobile.pdf`
-
-> Para visualizarlo en esta página, primero debe subirse el PDF a una ubicación accesible y reemplazar el enlace siguiente por su URL real.
-
+[📄 Documento completo del Proyecto ABP](https://docs.google.com/document/d/1N8GT9Anp4qMSbimt7_7sVoUKr4jQCn3VfdwsHnxXgLA/edit?usp=sharing)
 [📄 Consultar póster ABP](https://drive.google.com/file/d/11OLBn57j0-19F97Qc01HkphvtzFKHTm8/view?usp=sharing)
 
 ## 👥 Equipo y contexto académico
