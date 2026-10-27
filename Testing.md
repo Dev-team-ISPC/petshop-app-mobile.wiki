@@ -1,8 +1,12 @@
 # Testing — Sprint 2
 
-**Petshop App Mobile · Dev Team ISPC** · Responsable: Maximiliano Fernandez · Última actualización: 14/10/2026
+**Petshop App Mobile · Dev Team ISPC** · Responsable: Maximiliano Fernandez · Última actualización: 26/10/2026
 
 Punto de entrada único a la documentación de calidad del proyecto.
+
+> **Historial de esta página**
+> - 14/10/2026, 23:06: versión del Sprint 2, que reemplazó a la del Sprint 1 (12 casos en "No ejecutado"). Se puede ver en el [historial de la página](https://github.com/Dev-team-ISPC/petshop-app-mobile/wiki/Testing/_history).
+> - 26/10/2026: correcciones de la devolución del Sprint 2: caso de **IDOR** automatizado (PR #156), tests del backend en el **pipeline**, auditoría de accesibilidad **ejecutada** con 7 hallazgos cargados como Issue, justificación ampliada del **ViewModel** y evidencias en Drive.
 
 | Documento | Enlace |
 |---|---|
@@ -10,6 +14,7 @@ Punto de entrada único a la documentación de calidad del proyecto.
 | Planilla de Test Cases (hojas: Casos, Seguridad, Accesibilidad) | [Abrir en Google Sheets](https://docs.google.com/spreadsheets/d/1t8b-YALLPzPCYl_eKObw5WaSQCWDLmiNfN3-B3t4wMI/edit?usp=sharing) |
 | Matriz de trazabilidad | Hoja **Trazabilidad** de la [planilla](https://docs.google.com/spreadsheets/d/1t8b-YALLPzPCYl_eKObw5WaSQCWDLmiNfN3-B3t4wMI/edit?usp=sharing) |
 | Informe de Accesibilidad | [Accesibilidad](Accesibilidad) |
+| Evidencias (capturas de los casos y de la auditoría) | [Carpeta de Drive](https://drive.google.com/drive/folders/1vhtnmoDCip7NYtRXeTeQBOhAbbvLNo57) |
 | Casos de prueba de seguridad | [Ciberseguridad → sección 8](Ciberseguridad) |
 | Tablero Kanban | [Project del equipo](https://github.com/orgs/Dev-team-ISPC/projects/1) |
 | Release entregado (APK firmado) | [v1.0.0 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
@@ -35,7 +40,7 @@ Punto de entrada único a la documentación de calidad del proyecto.
            ┌──┴────────────────────────────────────┴──┐
            │ Integración de red: 11 tests             │  MockWebServer
         ┌──┴──────────────────────────────────────────┴──┐
-        │ Unitarios: 96 tests (app) + 8 tests (backend)  │  JUnit / Django
+        │ Unitarios: 96 tests (app) + 16 tests (backend) │  JUnit / Django
         └────────────────────────────────────────────────┘
 ```
 
@@ -50,7 +55,7 @@ La base es ancha porque los tests unitarios son rápidos (milisegundos), determi
 | API (caja negra) | Postman + Newman | Sprint 3 | **53 pedidos, 247 verificaciones**, con casos negativos (`NEG`) y de seguridad (`SEG`) | `tests/api/` |
 | UI instrumentada | Espresso + Screen Objects | 1 flujo crítico | **3 flujos, 7 tests**, 5 Screen Objects | `android/app/src/androidTest` |
 | Accesibilidad automática | Accessibility Test Framework | Activado en el test de Espresso | Activado en **todos** los flujos (`PruebaUi`) | `soporte/PruebaUi.java` |
-| Backend | Django test runner | — | **8 tests** de los registros de seguridad | `backend/api/tests.py` |
+| Backend | Django test runner | — | **16 tests:** registros de seguridad (8), **IDOR** (7) y minimización de datos (1). Corren en el pipeline | `backend/api/tests.py` |
 | Sistema (UI Automator) | — | Si la app lo requiere | **No aplica** (ver 1.4) | — |
 | E2E (Appium) | — | Deseable | No se hizo (Sprint 3) | — |
 
@@ -76,7 +81,14 @@ Se aplicó el checklist de decisión de la cátedra: **ejecución repetitiva**, 
 ### 1.4 Justificaciones y desviaciones
 
 - **AUT-SYS (UI Automator): no aplica.** La app no solicita permisos peligrosos (ubicación, cámara, notificaciones) ni interactúa con otras apps. Sólo usa `INTERNET` y `ACCESS_NETWORK_STATE`, que Android concede al instalar sin mostrar ningún diálogo. No hay flujo del sistema que automatizar.
-- **AUT-UNIT-02 (ViewModel con repositorio simulado): desviación documentada.** La app no usa la arquitectura ViewModel: las Activities llaman a la capa de red. En su lugar, la lógica se extrajo a clases puras (`Validaciones`, `Estados`, `Fechas`, `ReglasVacunacion`, `ReglasHome`, `ReglasSplash`) que se prueban en la JVM, y la sesión se abstrajo en la interfaz `AlmacenTokens` para poder reemplazarla por una versión en memoria. Migrar una pantalla (Login) a ViewModel con su repositorio queda planificado para el Sprint 3.
+- **AUT-UNIT-02 (ViewModel con repositorio simulado): desviación documentada.** La app no usa la arquitectura ViewModel: desde el Sprint 1, las Activities llaman a la capa de red con callbacks de Retrofit.
+  - **Por qué no se migró en el Sprint 2.** Pasar a ViewModel implicaba tocar las 19 pantallas a mitad del sprint, con riesgo de regresiones en el recorrido principal. Agregar un ViewModel sólo para el test hubiera sido probar código que la app no ejecuta.
+  - **Cómo se cubre el objetivo del mínimo** (aislar la lógica de la interfaz y simular a los colaboradores):
+    - La lógica se extrajo a clases puras (`Validaciones`, `Estados`, `Fechas`, `ReglasVacunacion`, `ReglasHome`, `ReglasSplash`): **96 tests** en la JVM, sin Android, con clases de equivalencia y valores límite.
+    - La sesión se abstrajo en la interfaz `AlmacenTokens`, que los tests reemplazan por una versión en memoria.
+    - El colaborador externo (la API) se simula con **MockWebServer** (11 tests: 200, 400, 401 con renovación del token, 403 y 500).
+  - **Qué falta, y lo reconocemos:** no hay un *mock* en el sentido de Mockito (un objeto falso en memoria al que se le verifica cómo se lo llamó). MockWebServer es un servidor HTTP real que devuelve respuestas programadas: prueba la cadena completa (Retrofit, Gson, interceptores), pero es una prueba de integración, no un unitario puro.
+  - **Plan para el Sprint 3** (issue #166): `LoginViewModel` que recibe una interfaz `AuthRepositorio`; en el test, `@Mock AuthRepositorio` devuelve éxito o 401, se verifica que el `LiveData` pasa por *cargando → ok* o *cargando → error* (con `InstantTaskExecutorRule`) y que el repositorio se llamó una sola vez (`verify`). `FlujoLoginTest` cubre la pantalla durante la migración.
 - **AUT-NET-01 ("un repositorio contra MockWebServer").** No hay clase repositorio: se prueba la interfaz `PetshopApi` armada con el **cliente real** (los mismos interceptores, el mismo authenticator y el mismo conversor que usa la app) mediante `ApiClient.construirCon(url, almacén)`. Cubre lo mismo que pide el mínimo: parseo del JSON y manejo de errores sin red real.
 - **AUT-UI-03 (prohibido `Thread.sleep()`).** Ningún test usa `Thread.sleep()`. La clase `Esperar` reintenta la verificación cada 100 ms con un tope de 5 segundos, porque Espresso no espera los pedidos de red que OkHttp hace en segundo plano. Funciona sin fallos intermitentes porque el servidor es simulado y responde en milisegundos, pero sigue siendo una espera por sondeo: la solución definitiva (un `IdlingResource` de OkHttp) queda para el Sprint 3, como indica el documento de mínimos.
 
@@ -98,7 +110,7 @@ El equipo numeró sus issues siguiendo el documento completo del Proyecto ABP. E
 | Mínimo | Qué pide | Cómo se cumple | Issues |
 |---|---|---|---|
 | AUT-UNIT-01 | Tests en `app/src/test/java`, en el paquete de la clase que prueban | Los 10 archivos de `src/test` | #74, #82, #90, #106, #120, #123 |
-| AUT-UNIT-02 | ViewModel con 2 tests (caso feliz y de error) y repositorio simulado | **Desviación documentada** (1.4) | — |
+| AUT-UNIT-02 | ViewModel con 2 tests (caso feliz y de error) y repositorio simulado | **Desviación documentada** (1.4), planificada para el Sprint 3 | #166 |
 | AUT-UNIT-03 | Un validador con al menos 4 tests por clases de equivalencia y valores límite | `ValidacionesAccesoTest` (16), `ValidacionesMascotaTest` (8), `ValidacionesServicioTest` (6) | #74, #82, #106 |
 | AUT-UNIT-04 | Patrón AAA y nombres `condicion_resultadoEsperado` | Todos los tests | — |
 | AUT-NET-01 | La capa de red contra MockWebServer, nunca contra la red real | `RedApiTest`, `RedTurnosVacunasTest` | #124, #125, #121 |
@@ -107,7 +119,7 @@ El equipo numeró sus issues siguiendo el documento completo del Proyecto ABP. E
 | AUT-UI-02 | Al menos un Screen Object con las reglas del patrón | 5 Screen Objects (PR #144) | #143 |
 | AUT-UI-03 | Sin `Thread.sleep()` | Cumplido (ver 1.4) | — |
 | ACC-01 | `AccessibilityChecks.enable()` en el test de Espresso | En `PruebaUi`, para todos los flujos: **0 errores** | #108 |
-| ACC-02 | Accessibility Scanner en 3 pantallas y al menos 2 hallazgos cargados como Issue | Ver [Accesibilidad](Accesibilidad) | #85 |
+| ACC-02 | Accessibility Scanner en 3 pantallas y al menos 2 hallazgos cargados como Issue | Scanner en **8 pantallas** y TalkBack en un teléfono físico: **7 hallazgos** cargados como Issue, 3 corregidos (PR #158). Ver [Accesibilidad](Accesibilidad) | #85, #86, #159 a #165 |
 
 ### 2.2 Códigos del equipo → tests
 
@@ -126,6 +138,8 @@ El equipo numeró sus issues siguiendo el documento completo del Proyecto ABP. E
 | AUT-UI-02 | #83 | `flujos/FlujoRegistroTest` | Lautaro Ancillotti |
 | AUT-UI-03 | #122 | `flujos/FlujoCarnetTest` | Maximiliano Fernandez (reasignada, PR #151) |
 | AUT-SYS-01 | #76 | No aplica (1.4) | — |
+| TK-S2-15 | #103 | `backend/api/tests.py` · `RegistrosDeSeguridadTest` | Maximiliano Fernandez |
+| TK-S2-18 (IDOR y minimización de datos) | #155 | `backend/api/tests.py` · `RecursosAjenosTest`, `VeterinariosTest` | Maximiliano Fernandez |
 | ACC-01 a ACC-05 | #85, #86, #87, #108, #109 | Ver [Accesibilidad](Accesibilidad) | Equipo |
 
 > Las tareas #120, #121 y #122 estaban planificadas inicialmente para Claudio Nicolás Audicio. Para completar la entrega del Sprint 2 a tiempo quedaron a cargo de Maximiliano Fernandez, como prevé la contingencia del riesgo R2 del Plan de Pruebas (el detalle está en los comentarios de cada issue).
@@ -140,7 +154,7 @@ El equipo numeró sus issues siguiendo el documento completo del Proyecto ABP. E
 |---|---|---|
 | JDK | 17 | El que trae Android Studio (carpeta `jbr`) u otro JDK 17 instalado |
 | Android SDK | API 34 para compilar | Lo instala Android Studio |
-| Emulador o dispositivo | Android 5.0 (API 21) o superior | Los flujos se ejecutaron en un emulador Pixel 7 Pro (API 33) y en un Motorola moto g200 5G (Android 12) |
+| Emulador o dispositivo | Android 5.0 (API 21) o superior | Los flujos se ejecutaron en un emulador Pixel 7 Pro (API 33) y en un Motorola moto g200 5G (Android 12). La auditoría de accesibilidad, en un Motorola moto g31 (Android 12) |
 | Python | 3.12 | Sólo para los tests del backend y para levantar la API local |
 | Node.js | 20 | Sólo para Newman |
 
@@ -203,7 +217,7 @@ newman run Petshop-API.postman_collection.json -e local.postman_environment.json
 `.github/workflows/ci.yml` se ejecuta en cada push y en cada Pull Request a `main`, `develop` y `release`:
 
 - **App · tests unitarios y de red:** `testDebugUnitTest`.
-- **API · colección Postman con Newman:** levanta el backend con SQLite y los datos del `seed`, y corre la colección.
+- **API · colección Postman con Newman:** corre los **tests de Django** (`python manage.py test api`, desde el PR #156); después levanta el backend con SQLite y los datos del `seed`, y corre la colección.
 
 Los reportes HTML quedan como **artefactos** de cada ejecución (pestaña Actions → la ejecución → Artifacts). Los flujos de Espresso necesitan un emulador y por ahora se ejecutan en local; llevarlos al pipeline queda para el Sprint 3.
 
@@ -218,7 +232,9 @@ Los reportes HTML quedan como **artefactos** de cada ejecución (pestaña Action
 | Unitarios y de red (app) | 14/10/2026 | `main` · tag `v1.0.0-sprint2` | **107 / 107** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/38662790917) |
 | Espresso + ATF | 13/10/2026 | Ramas del Sprint 2 sobre `develop`, emulador Pixel 7 Pro API 33 | **7 / 7** ✅, 0 errores de accesibilidad | Reporte HTML de Gradle (ejecución local) |
 | Espresso por integrante | 14/10/2026 | Cada flujo en su Pull Request (#148, #150, #151) | ✅ en cada PR | Reporte HTML de Gradle de cada PR |
-| Backend | 13/10/2026 | PR #140 | **8 / 8** ✅ | [PR #140](https://github.com/Dev-team-ISPC/petshop-app-mobile/pull/140) |
+| Backend | 26/10/2026 | `develop` después del PR #156 | **16 / 16** ✅ (incluye los 7 de IDOR) | [Ejecución del pipeline](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/40422385353) |
+| Espresso del carnet y del login | 26/10/2026 | PR #158, emulador Pixel 7 Pro API 33 | **4 / 4** ✅ | Reporte HTML de Gradle (ejecución local, script del PR) |
+| Accesibilidad manual | 26/10/2026 | APK v1.0.0, Motorola moto g31 (Android 12) | Scanner en 8 pantallas y TalkBack: **7 hallazgos** | [Informe de Accesibilidad](Accesibilidad) |
 | Newman | 14/10/2026 | `main` · tag `v1.0.0-sprint2` | **53 pedidos, 247 verificaciones, 0 fallas** ✅ | [Ejecución del pipeline en `main`](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/38662790917) |
 | APK firmado (prueba de humo) | 14/10/2026 | Release v1.0.0 | Login inválido y válido, Mis mascotas, carnet, sesión persistente y cierre de sesión ✅ | [Release v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
 | Casos manuales | 14/10/2026 | Release v1.0.0 | En ejecución: cada integrante carga sus casos y resultados | Hojas **Resumen** y **Casos** de la [planilla](https://docs.google.com/spreadsheets/d/1t8b-YALLPzPCYl_eKObw5WaSQCWDLmiNfN3-B3t4wMI/edit?usp=sharing) |
@@ -230,15 +246,16 @@ Los reportes HTML quedan como **artefactos** de cada ejecución (pestaña Action
 | BUG01: "Registrate" volvía al Login (devolución de la Evidencia 2) | Prueba manual del docente | Corregido (PR #66); prueba de regresión automática en `FlujoRegistroTest` |
 | Borrar un servicio o una vacuna en uso devolvía 500 | Revisión de seguridad del backend | Corregido: ahora 409 (PR #140), con test |
 | H1: el administrador puede cambiar el estado de un turno por la API | Revisión de la matriz de autorización | Abierto, planificado para el Sprint 3 ([Ciberseguridad → 9](Ciberseguridad)) |
-| H2: la lista de veterinarios expone email y teléfono | Revisión de la matriz de autorización | Abierto, planificado para el Sprint 3 |
-| Hallazgos de accesibilidad | Accessibility Scanner y TalkBack | Ver [Accesibilidad](Accesibilidad) |
+| H2: la lista de veterinarios expone email y teléfono | Revisión de la matriz de autorización | **Corregido** (PR #156): devuelve sólo `id` y `nombre`, con test (`VeterinariosTest`) |
+| BUG-ACC-01, 03 y 04: botón + sin contraste, error del login que TalkBack no lee, carnet con letra grande | Accessibility Scanner, TalkBack y letra al máximo | **Corregidos** (PR #158) · #159, #161, #162 |
+| BUG-ACC-02, 05, 06 y 07 | Accessibility Scanner | Abiertos, con la corrección propuesta (Sprint 3) · #160, #163, #164, #165 |
 
 ---
 
 ## 5. Accesibilidad
 
 - **Automática:** el Accessibility Test Framework está activado en todos los flujos de Espresso. En cada clic o escritura revisa la pantalla completa (tamaño de las áreas táctiles, contraste, etiquetas). Criterio de aceptación: **0 errores**. Resultado: 0 errores en Login, Registro, Inicio, Mis mascotas y Carnet.
-- **Manual:** auditoría con Accessibility Scanner y recorrido con TalkBack. Resultados, hallazgos e Issues en el [Informe de Accesibilidad](Accesibilidad).
+- **Manual:** auditoría con Accessibility Scanner (8 pantallas, 39 avisos verificados uno por uno: 6 hallazgos, 5 falsos positivos y 7 aceptados) y recorrido con TalkBack (1 hallazgo), en un Motorola moto g31. Resultados, hallazgos e Issues en el [Informe de Accesibilidad](Accesibilidad).
 
 ---
 
