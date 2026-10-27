@@ -104,6 +104,7 @@ El trabajo se organizó de manera colaborativa, utilizando el repositorio de Git
 El proyecto ABP y póster ABP reúne la problemática, los objetivos, la fundamentación, la hipótesis, las tecnologías, las etapas de desarrollo y los resultados del proyecto.
 
 [📄 Documento completo del Proyecto ABP](https://docs.google.com/document/d/1N8GT9Anp4qMSbimt7_7sVoUKr4jQCn3VfdwsHnxXgLA/edit?usp=sharing)
+
 [📄 Consultar póster ABP](https://drive.google.com/file/d/11OLBn57j0-19F97Qc01HkphvtzFKHTm8/view?usp=sharing)
 
 ## 👥 Equipo y contexto académico
