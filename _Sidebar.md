@@ -1,6 +1,6 @@
 ### 🐾 Petshop App Mobile
 - [[Inicio|Home]]
-- [Descargar APK v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2)
+- [Descargar APK v1.0.1](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2)
 
 ### Sprints
 - [[Sprint 0]]

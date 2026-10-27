@@ -17,7 +17,7 @@ Punto de entrada único a la documentación de calidad del proyecto.
 | Evidencias (capturas de los casos y de la auditoría) | [Carpeta de Drive](https://drive.google.com/drive/folders/1vhtnmoDCip7NYtRXeTeQBOhAbbvLNo57) |
 | Casos de prueba de seguridad | [Ciberseguridad → sección 8](Ciberseguridad) |
 | Tablero Kanban | [Project del equipo](https://github.com/orgs/Dev-team-ISPC/projects/1) |
-| Release entregado (APK firmado) | [v1.0.0 · Sprint 2](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
+| Release entregado (APK firmado) | [v1.0.1 · Sprint 2, correcciones](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.1-sprint2) · antes: [v1.0.0](https://github.com/Dev-team-ISPC/petshop-app-mobile/releases/tag/v1.0.0-sprint2) |
 | Historial de ejecuciones del pipeline | [GitHub Actions](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions) |
 | Issues de automatización | [Etiqueta automatización](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues?q=label%3Aautomatización) |
 | Issues de accesibilidad | [Etiqueta accesibilidad](https://github.com/Dev-team-ISPC/petshop-app-mobile/issues?q=label%3Aaccesibilidad) |
