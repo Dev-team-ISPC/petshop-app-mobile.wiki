@@ -99,3 +99,15 @@ La validación se realiza en el backend y las contraseñas se almacenan mediante
 
 Completar en iteraciones posteriores con Pull Requests, commits, pruebas, capturas y bugs vinculados. Diferenciar siempre entre controles diseñados, implementados y verificados.
 
+
+### Sprint 2 · evidencias verificadas
+
+*Agregado el 26/10/2026 por Maximiliano Fernandez. No modifica el resto de la página.*
+
+| Control | Estado | Evidencia |
+|---|---|---|
+| **Video de demostración** (SEC-S2-07): registro con contraseña robusta y rol fijo de cliente, login fallido con mensaje genérico, sesión con access y refresh token, interfaz según el rol, 403 de la API a un cliente en `/api/usuarios/` y cierre de sesión con el refresh invalidado | Verificado | [video_autenticacion.mp4](https://drive.google.com/file/d/1WFYJksobAN51jrYDFnHipjOuClYiccB4/view) (2:47) · #111 |
+| Registros de seguridad (inicios de sesión, intentos fallidos, accesos denegados, cambios de rol), sin contraseñas ni tokens | Implementado y probado | PR #140 · 8 tests de Django |
+| **Autorización por propietario (IDOR):** un cliente no puede ver, modificar ni borrar recursos de otro cambiando el id (responde 404) | Implementado y probado | PR #156 · 7 tests de Django (`RecursosAjenosTest`) y 2 pedidos de Postman |
+| **Minimización de datos (H2):** el selector de veterinarios devuelve sólo `id` y `nombre` | Corregido y probado | PR #156 · `VeterinariosTest` |
+| Tests de seguridad en el pipeline | En cada push y Pull Request | [Ejecución del CI](https://github.com/Dev-team-ISPC/petshop-app-mobile/actions/runs/40422385353) |
